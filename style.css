@@ -1,1 +1,30 @@
+.hero {
+    text-align: center;
+    background-color: #168fe8;
+}
 
+.hero h1 {
+    font-size: 4rem;
+    color: white;
+    text-shadow:
+        -3px -3px black,
+         3px -3px black,
+        -3px  3px black,
+         3px  3px black;
+}
+
+.hero-world {
+    background-image: url("assets/hero-background.png");
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.hero-world img {
+    height: 100px;
+    image-rendering: pixelated;
+}
