@@ -276,3 +276,28 @@ body {
 .steam-link:hover {
     color: white;
 }
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .hero-banner {
+        height: 250px;
+    }
+
+    .hero-banner h1 {
+        font-size: 42px;
+        margin-top: 20px;
+    }
+
+    .hero-info {
+        padding: 15px;
+    }
+
+    .hero-info p {
+        font-size: 16px;
+    }
+
+}
