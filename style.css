@@ -88,7 +88,93 @@ body {
 
     font-size: 15px;
 }
+/* =========================
+   GAMES DROPDOWN
+========================= */
 
+.dropdown {
+    position: relative;
+    height: 100%;
+}
+
+
+/* Games button */
+
+.dropdown-button {
+    height: 100%;
+
+    border: none;
+    cursor: pointer;
+
+    font-family: inherit;
+    font-size: 15px;
+}
+
+
+/* Small arrow */
+
+.arrow {
+    font-size: 10px;
+    margin-left: 5px;
+}
+
+
+/* Dropdown menu */
+
+.dropdown-menu {
+    display: none;
+
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    min-width: 180px;
+
+    background-color: #3269e8;
+
+    border: 1px solid #2855c9;
+
+    z-index: 100;
+}
+
+
+/* Dropdown links */
+
+.dropdown-menu a {
+    display: block;
+
+    padding: 14px 18px;
+
+    color: white;
+    text-decoration: none;
+
+    font-size: 14px;
+
+    border-bottom: 1px solid #2855c9;
+}
+
+
+/* Hover effects */
+
+.dropdown-menu a:hover {
+    background-color: #4949f0;
+}
+
+
+/* Show dropdown when opened */
+
+.dropdown.open .dropdown-menu {
+    display: block;
+}
+
+
+/* Desktop: also open on hover */
+
+@media (min-width: 769px) {
+    .dropdown:hover .dropdown-menu {
+        display: block;
+    }
+}
 
 /* Currently selected page */
 
