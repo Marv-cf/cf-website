@@ -311,13 +311,17 @@ body {
 
     display: flex;
     flex-direction: row;
-
     align-items: center;
 
     background-color: #168fe8;
 
     border-top: 2px solid black;
     border-bottom: 2px solid black;
+    border-left: 2px solid black;
+    border-right: 2px solid black;
+    /* Prevent content from becoming excessively wide */
+    max-width: 1600px;
+    margin: 0 auto;
 }
 
 
@@ -326,13 +330,13 @@ body {
 ========================= */
 
 .game-description {
-    width: 36%;
+    flex: 1;
+    min-width: 370px;
 
-    padding: 20px;
+    padding: 30px;
 
     display: flex;
     flex-direction: column;
-
     align-items: center;
     text-align: center;
 
@@ -340,42 +344,15 @@ body {
 }
 
 
-.game-description h2 {
-    font-size: 37px;
-    text-decoration: underline;
-
-}
-
-
-.game-description p {
-    font-size: 22px;
-    font-weight: bold;
-
-    line-height: 1.6;
-}
-
-
-.game-more {
-    color: black;
-
-    font-size: 22px;
-    font-weight: bold;
-
-    text-decoration: underline;
-}
-
-
-/* =========================
-   GAMEPLAY IMAGE
-========================= */
-
 .game-image {
-    width: 64%;
+    flex: 1.8;
+    min-width: 0;
 
     display: flex;
     justify-content: center;
     align-items: center;
 
+    background-color: #444444;
 }
 
 
@@ -384,4 +361,47 @@ body {
     height: auto;
 
     display: block;
+}
+
+
+.game-description h2 {
+    font-size: clamp(22px, 1.5vw, 42px);
+}
+
+.game-description p {
+    font-size: clamp(14px, 1vw, 28px);
+    font-weight: bold;
+
+    line-height: 1.6;
+}
+
+.game-more {
+    font-size: clamp(16px, 1.2vw, 28px);
+
+    color: black;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+@media (max-width: 850px) {
+
+    .game-section {
+        flex-direction: column;
+    }
+
+    .game-description {
+        width: 100%;
+        min-width: 0;
+
+        padding: 25px;
+
+        flex: auto;
+    }
+
+    .game-image {
+        width: 100%;
+
+        flex: auto;
+    }
+
 }
