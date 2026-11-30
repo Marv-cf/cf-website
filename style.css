@@ -1,19 +1,4 @@
-.hero {
-    text-align: center;
-    background-color: #168fe8;
-}
-
-.hero h1 {
-    font-size: 4rem;
-    color: white;
-    text-shadow:
-        -3px -3px black,
-         3px -3px black,
-        -3px  3px black,
-         3px  3px black;
-}
-
-.hero-world {
+body {
     background-image: url("mesh gradient.png");
     background-size: cover;
     background-position: center;
@@ -22,9 +7,4 @@
     display: flex;
     align-items: flex-end;
     justify-content: center;
-}
-
-.hero-world img {
-    height: 100px;
-    image-rendering: pixelated;
 }
