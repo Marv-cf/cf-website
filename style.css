@@ -1,10 +1,130 @@
+/* Reset default browser spacing */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* General page */
+
 body {
-    background-image: url("mesh gradient.png");
-    background-size: cover;
-    background-position: center;
-    height: 350px;
+    font-family: Arial, sans-serif;
+    background-color: #168fe8;
+}
+
+
+/* Navbar */
+
+.navbar {
+    width: 100%;
+    height: 60px;
+
+    background-color: #2499f5;
 
     display: flex;
-    align-items: flex-end;
+    justify-content: space-between;
+    align-items: center;
+
+    border-bottom: 1px solid #176fc0;
+}
+
+
+/* Left side of navbar */
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+
+/* Logo */
+
+.logo {
+    height: 100%;
+    width: 70px;
+
+    display: flex;
     justify-content: center;
+    align-items: center;
+
+    background-color: #4444e8;
+}
+
+.logo img {
+    width: 55px;
+    height: 55px;
+
+    object-fit: contain;
+}
+
+
+/* Navigation links */
+
+.nav-links {
+    display: flex;
+    height: 100%;
+}
+
+.nav-item {
+    height: 100%;
+    padding: 0 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+    color: white;
+
+    background-color: #3269e8;
+
+    border-right: 1px solid #2855c9;
+
+    font-size: 15px;
+}
+
+
+/* Currently selected page */
+
+.nav-item.active {
+    background-color: #4949f0;
+}
+
+
+/* Right side of navbar */
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding-right: 15px;
+}
+
+
+/* Buttons */
+
+.nav-button {
+    padding: 10px 20px;
+
+    border-radius: 25px;
+
+    background-color: #0876c9;
+
+    text-decoration: none;
+    color: white;
+
+    font-size: 14px;
+
+    transition: background-color 0.2s;
+}
+
+
+/* Hover effect */
+
+.nav-button:hover {
+    background-color: #005da8;
 }
