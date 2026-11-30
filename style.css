@@ -490,3 +490,117 @@ body {
     }
 
 }
+
+
+/* =========================
+   SOCIAL MEDIA BAR
+========================= */
+
+.social-bar {
+    width: 100%;
+
+    background-color: #168fe8;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 30px;
+
+    padding: 20px;
+}
+
+
+/* Social icons */
+
+.social-bar img {
+    width: 32px;
+    height: 32px;
+
+    object-fit: contain;
+
+    transition: transform 0.2s;
+}
+
+
+/* Icon hover effect */
+
+.social-bar a:hover img {
+    transform: scale(1.2);
+}
+
+
+/* =========================
+   LEGAL FOOTER
+========================= */
+
+.site-footer {
+    width: 100%;
+
+    background-color: #111111;
+    color: white;
+
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 15px;
+}
+
+
+/* Legal links */
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+
+    gap: 25px;
+}
+
+
+.footer-links a {
+    color: white;
+
+    text-decoration: none;
+    font-size: 14px;
+}
+
+
+/* Hover effect */
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+
+/* Copyright text */
+
+.site-footer p {
+    font-size: 12px;
+    color: #aaaaaa;
+}
+
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+
+    .social-bar {
+        gap: 20px;
+    }
+
+    .social-bar img {
+        width: 26px;
+        height: 26px;
+    }
+
+    .footer-links {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+}
