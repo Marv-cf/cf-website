@@ -33,8 +33,7 @@ document.addEventListener("keydown", function(event) {
 });
 
 
-if (slideImage) {
-    const slides = [
+const slides = [
         "/assets/Ella Banner 2.png",
         "/assets/Ella Banner 3.png",
         "/assets/Ella Banner 4.png"
@@ -90,4 +89,4 @@ if (slideImage) {
     });
     
     setInterval(nextSlide, 5000);
-}
+
