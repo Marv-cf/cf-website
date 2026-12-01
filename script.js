@@ -35,9 +35,9 @@ document.addEventListener("keydown", function(event) {
 
 
 const slides = [
-    "/assets/screenshots/screenshot1.png",
-    "/assets/screenshots/screenshot2.png",
-    "/assets/screenshots/screenshot3.png"
+    "/assets/Ella Banner 2.png",
+    "/assets/Ella Banner 3.png",
+    "/assets/Ella Banner 4.png"
 ];
 
 const slideImage = document.getElementById("slide-image");
