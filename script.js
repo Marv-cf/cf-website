@@ -2,16 +2,12 @@ const gamesButton = document.getElementById("games-button");
 const gamesDropdown = document.querySelector(".dropdown");
 
 
-// Open / close dropdown when clicking Games
-
 gamesButton.addEventListener("click", function() {
 
     gamesDropdown.classList.toggle("open");
 
 });
 
-
-// Close dropdown when clicking somewhere else
 
 document.addEventListener("click", function(event) {
 
@@ -24,8 +20,6 @@ document.addEventListener("click", function(event) {
 });
 
 
-// Close dropdown when pressing Escape
-
 document.addEventListener("keydown", function(event) {
 
     if (event.key === "Escape") {
@@ -37,3 +31,62 @@ document.addEventListener("keydown", function(event) {
     }
 
 });
+
+
+
+const slides = [
+    "/assets/screenshots/screenshot1.png",
+    "/assets/screenshots/screenshot2.png",
+    "/assets/screenshots/screenshot3.png"
+];
+
+const slideImage = document.getElementById("slide-image");
+const prevButton = document.getElementById("prev-slide");
+const nextButton = document.getElementById("next-slide");
+const dots = document.querySelectorAll(".slide-dot");
+
+let currentSlide = 0;
+
+function showSlide(index) {
+
+    if (index >= slides.length) {
+        index = 0;
+    }
+
+    if (index < 0) {
+        index = slides.length - 1;
+    }
+
+    currentSlide = index;
+
+    slideImage.src = slides[currentSlide];
+
+    dots.forEach((dot, i) => {
+        dot.classList.toggle("active", i === currentSlide);
+    });
+}
+
+function nextSlide() {
+    showSlide(currentSlide + 1);
+}
+
+function prevSlide() {
+    showSlide(currentSlide - 1);
+}
+
+nextButton.addEventListener("click", nextSlide);
+prevButton.addEventListener("click", prevSlide);
+
+dots.forEach((dot) => {
+
+    dot.addEventListener("click", () => {
+
+        const index = Number(dot.dataset.slide);
+
+        showSlide(index);
+
+    });
+
+});
+
+setInterval(nextSlide, 5000);
