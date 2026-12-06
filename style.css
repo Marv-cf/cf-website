@@ -620,6 +620,8 @@ body {
 .enigma-banner {
     width: 100%;
     height: 700px;
+    max-width: 1000px;
+    max-height: 2000px;
 
     background-image: url("assets/Enigma Banner 2.png");
     background-size: cover;
